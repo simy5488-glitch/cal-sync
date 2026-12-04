@@ -27,4 +27,4 @@ jobs:
           CALENDAR_EMAIL: ${{ secrets.CALENDAR_EMAIL }}
           PORTAL_EMAIL: ${{ secrets.PORTAL_EMAIL }}
           PORTAL_PASSWORD: ${{ secrets.PORTAL_PASSWORD }}
-        run: python sync.py
+        run: python -u sync.py
