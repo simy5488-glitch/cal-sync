@@ -17,7 +17,7 @@ jobs:
 
       - name: Installa librerie
         run: |
-          pip install pandas openpyxl O365 requests msal
+          pip install O365 requests msal
 
       - name: Esegui Script
         env:
@@ -25,5 +25,6 @@ jobs:
           CLIENT_SECRET: ${{ secrets.AZURE_CLIENT_SECRET }}
           TENANT_ID: ${{ secrets.AZURE_TENANT_ID }}
           CALENDAR_EMAIL: ${{ secrets.CALENDAR_EMAIL }}
-          DRIVE_FILE_ID: ${{ secrets.DRIVE_FILE_ID }}
+          PORTAL_EMAIL: ${{ secrets.PORTAL_EMAIL }}
+          PORTAL_PASSWORD: ${{ secrets.PORTAL_PASSWORD }}
         run: python sync.py
